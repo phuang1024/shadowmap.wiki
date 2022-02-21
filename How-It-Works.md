@@ -50,4 +50,6 @@ say we get 3 meters and 1 meter, respectively. This means that the light hits so
 in this direction, but our voxel is 3 meters away. This means our voxel falls in the shadow of another
 object, so we don't add the light's influence to the voxel.
 
-We can repeat the process for every pixel in the camera, and we get an image with shadows.
+The process described above is repeated for every light in the scene. One light might illuminate a voxel,
+but another might not. We then repeat the whole thing for every pixel in the camera, and we get an image
+with shadows.
