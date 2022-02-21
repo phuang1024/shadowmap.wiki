@@ -27,6 +27,10 @@ Here is an example depth map with a cube in the scene:
 
 ![](https://github.com/phuang1024/shadowmap/blob/main/docs/depth.jpg)
 
+The dark areas around the cube indicate that they are infinitely far away, which means there is no
+object there. The cube brightens near the vertex, indicating that the vertex is closer to the light
+than other parts.
+
 ## Shadow or not?
 
 ![](https://github.com/phuang1024/shadowmap/blob/main/docs/cube.jpg)
