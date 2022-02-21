@@ -14,4 +14,13 @@ However, raytracing is slow, because many samples and bounces are needed to remo
 Shadow mapping solves this problem by first computing shadows from the lights, and then projecting
 the scene to the camera. This is explained in more depth below.
 
-##
+## Depth Maps
+
+First, a depth map is generated for each light. This is an image where each pixel is interpreted
+as a length instead of a color. The depth map is calculated in all directions around the light,
+unlike a camera. The resulting depth map is a projection of the sphere around the light onto a plane.
+You can think of it like flattening the Earth into a map.
+
+Here is an example depth map with a cube in the scene:
+
+![](https://github.com/phuang1024/shadowmap/blob/main/docs/depth.jpg)
