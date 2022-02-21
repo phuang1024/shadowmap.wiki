@@ -1,0 +1,17 @@
+# How Shadow Mapping Works
+
+## What Is Shadow Mapping?
+
+Shadow Mapping is a rendering technique which is fast and moderately realistic (although
+none of those for my code).
+
+We can quickly project a scene onto the camera's view using geometry. However, this projected
+scene doesn't have shadows. Raytracing, another rendering technique, solves this problem
+by simulating light bouncing around the scene, which will allow the renderer to compute whether
+light hits a surface. See Wikipedia for more info.
+
+However, raytracing is slow, because many samples and bounces are needed to remove noise.
+Shadow mapping solves this problem by first computing shadows from the lights, and then projecting
+the scene to the camera. This is explained in more depth below.
+
+##
